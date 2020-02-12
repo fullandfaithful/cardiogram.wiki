@@ -1,6 +1,6 @@
 # Cardiogram ❤️
 
-Cardiogram is a Common Lisp test framework that aims at being comfortable and automatic.
+Cardiogram is a Common Lisp test framework that aims at being comfortable and automatic. Cardiogram is able to build tests suites hopefully eliminating such mental burdens as "How am I going to order all of this that I need to test?" or "I made a new feature that needs to be tested in the middle of all of this!" by simply telling lisp to "test this before that, now this after that, but don't test that if this other thing fails....".
 
 To use Cardiogram, load it with [Quicklisp](https://www.quicklisp.org/). I recommend you use [Ultralisp](https://ultralisp.org), to take advantage of its speed and package-inferred-system capabilities, which allow you to use cardiogram's toolkit, cardiogram's fixtures, or cardiogram's annotations as separate packages.
 
