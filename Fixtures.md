@@ -51,10 +51,10 @@ The `with-fixes` macro evaluates `body` in an implicit `progn`. After that, it f
 Additionally, one can specify what fixes to use on a given symbol. The `:only` command tells cardiogram to only use the fixes specified. The `:all-but` command tells cardiogram to use all but the specified fixes. With `all` Cardiogram uses all the fixes for the symbol. Lastly the `:and` command tells Cardiogram to use all *automatic fixes* plus the specified ones.
 
 ```
-(with-fixtures ((a :only value function) 
-                (c :all-but unintern)
-                (d :all)
-                (e :and unintern))
+(with-fixes ((a :only value function) 
+             (c :all-but unintern)
+             (d :all)
+             (e :and unintern))
   ...)
 ```
 
